@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "obsidian-cashbook",
+	"name": "记账本",
 	"version": "1.0.0",
-	"minAppVersion": "1.0.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"minAppVersion": "1.13.1",
+	"description": "在 Obsidian 中以 Markdown 管理月度账本、收支分类与储蓄目标。",
+	"author": "RARPEISHAN",
+	"authorUrl": "https://github.com/RARPEISHAN",
 	"isDesktopOnly": false
 }
