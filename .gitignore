@@ -78,3 +78,7 @@ docs/
 
 # WorkBuddy 本地项目数据
 .workbuddy/
+
+# ---------- 来自示例插件模板的补充 ----------
+*.iml
+*.map
